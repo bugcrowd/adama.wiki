@@ -1,6 +1,6 @@
 # Commander Adama
 
-![Adama](http://blogs.discovermagazine.com/sciencenotfiction/files/2008/07/adamajpg.jpg)
+![Adama](images/adama.jpg)
 
 Commander Adama is a command pattern library heavily inspired by Collective Idea's [Interactor](https://github.com/collectiveidea/interactor) gem.
 
